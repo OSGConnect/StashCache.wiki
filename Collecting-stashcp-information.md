@@ -5,4 +5,4 @@ The flume instance is configured to use http source listening on hadoop-dev.mwt2
 * HDFS (/user/ivukotic/StashCollector/)
 * ElasticSearch(index name: stashcache). 
 
-Flume instance can be monitored at: http://hadoop-dev.mwt2.org:34548/metrics
+Flume instance can be monitored at: http://hadoop-dev.mwt2.org:34547/metrics
